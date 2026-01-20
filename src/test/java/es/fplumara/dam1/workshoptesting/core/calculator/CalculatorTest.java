@@ -42,7 +42,7 @@ public class CalculatorTest {
 
     @BeforeAll
     public static void setUp(){
-        Calculator calculator = new Calculator();
+        calculator = new Calculator();
     }
 
     @Test
